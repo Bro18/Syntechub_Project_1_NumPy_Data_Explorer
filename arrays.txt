@@ -1,0 +1,4 @@
+# Format: name: rows separated by ';', values separated by ','
+marks: 78,85,90; 66,72,81; 92,88,95; 55,61,70
+bonus: 2,3,5
+numbers: 1,2,3,4,5,6,7,8,9,10,11,12
